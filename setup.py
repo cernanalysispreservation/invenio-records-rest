@@ -51,6 +51,9 @@ extras_require = {
     'opensearch2': [
         'invenio-search[opensearch2]>=2.0.0,<3.0.0',
     ],
+    'opensearch3': [
+        'invenio-search[opensearch3]>=2.0.0,<3.0.0',
+    ],
     'citeproc': [
         'citeproc-py>=0.3.0',
         'citeproc-py-styles>=0.1.0',
@@ -73,7 +76,8 @@ extras_require = {
 extras_require['all'] = []
 for name, reqs in extras_require.items():
     if name[0] == ':' or name in (
-            'elasticsearch2', 'elasticsearch5', 'elasticsearch6', 'opensearch1', 'opensearch2'):
+            'elasticsearch2', 'elasticsearch5', 'elasticsearch6',
+            'opensearch1', 'opensearch2', 'opensearch3'):
         continue
     extras_require['all'].extend(reqs)
 
